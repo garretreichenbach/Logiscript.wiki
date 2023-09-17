@@ -20,7 +20,7 @@ There is an in-game glossary which is far more complete than this page. Therefor
 
 ## Entity vs RemoteEntity:
 
-## ShieldSystem vs Shield:
+## Shield vs ShieldSystem:
 
 # API Functions
 
